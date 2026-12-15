@@ -3,7 +3,7 @@
   <img src="assets/logo.png" alt="Prodromos Logo" width="240" />
 </p>
 
-# 🧭 Prodromos
+# Prodromos
 
 > **Reverse engineering & legacy codebase mapping skill** — incremental, evidence-based, and built for local/low-VRAM agent workflows.
 
@@ -15,7 +15,7 @@
 
 - **Atomic Step-by-Step Execution:** Processes **one checklist item per invocation**, pausing for manual review before advancing.
 - **Lazy-Loaded Instructions:** Loads only the active phase manual and sub-tracker, keeping context lean and predictable—ideal for local models and constrained VRAM environments.
-- **Evidence-Based Documentation:** Every architectural claim, module boundary, business rule, or call chain must cite real file paths, classes, routes, or symbols. Ambiguities are explicitly flagged as `⚠️ Incerto`.
+- **Evidence-Based Documentation:** Every architectural claim, module boundary, business rule, or call chain must cite real file paths, classes, routes, or symbols. Ambiguities are explicitly flagged as `⚠️ Uncertain`.
 - **Two-Level State Tracking:** Separates macro phase progress (`tracker-mestre.md`) from granular per-phase micro-tasks (`trackers/01-*.md` – `05-*.md`).
 - **Strict Read-Only & Redaction Guardrails:** Never modifies source code outside `.code-map/` and automatically redacts credentials, tokens, and PII (`*******` / `[REDACTED]`).
 
@@ -25,11 +25,11 @@
 
 | Phase | Manual | Sub-Tracker | Deliverable | Focus |
 | :--- | :--- | :--- | :--- | :--- |
-| **1. Reconnaissance** | `phases/01-reconhecimento.md` | `01-reconhecimento.md` | `01-stack-e-estrutura.md` | Stack, runtimes, dependencies, directory layout, entrypoints & scripts |
-| **2. Architecture** | `phases/02-arquitetura.md` | `02-arquitetura.md` | `02-arquitetura-e-modulos.md` | Architectural styles, hybrid patterns/distortions, modules, data & test surface |
-| **3. Domain & Rules** | `phases/03-dominio-regras.md` | `03-dominio-regras.md` | `03-dominio-e-regras.md` | Data conventions, entities, relationships, and where business rules live |
-| **4. Features & Flows** | `phases/04-features-fluxos.md` | `04-features-fluxos.md` | `04-features-fluxos.md` | User/system features, entry triggers, call chains, and cross-module side effects |
-| **5. Consolidation** | `phases/05-consolidacao.md` | `05-consolidacao.md` | `mapa-da-aplicacao.md` | Unified executive & technical map, technical debt/risks, and navigation index |
+| **1. Reconnaissance** | `phases/01-discovery.md` | `01-discovery.md` | `01-stack-and-structure.md` | Stack, runtimes, dependencies, directory layout, entrypoints & scripts |
+| **2. Architecture** | `phases/02-architecture.md` | `02-architecture.md` | `02-architecture-and-modules.md` | Architectural styles, hybrid patterns/distortions, modules, data & test surface |
+| **3. Domain & Rules** | `phases/03-domain-and-rules.md` | `03-domain-and-rules.md` | `03-domain-and-rules.md` | Data conventions, entities, relationships, and where business rules live |
+| **4. Features & Flows** | `phases/04-features-and-flows.md` | `04-features-and-flows.md` | `04-features-and-flows.md` | User/system features, entry triggers, call chains, and cross-module side effects |
+| **5. Consolidation** | `phases/05-consolidation.md` | `05-consolidation.md` | `application-map.md` | Unified executive & technical map, technical debt/risks, and navigation index |
 
 ---
 
@@ -39,21 +39,21 @@
 prodromos/
 ├── SKILL.md                          # Master orchestrator, guardrails & execution loop
 ├── phases/
-│   ├── 01-reconhecimento.md          # Phase 1 instructions & deliverable template
-│   ├── 02-arquitetura.md             # Phase 2 instructions & deliverable template
-│   ├── 03-dominio-regras.md          # Phase 3 instructions & deliverable template
-│   ├── 04-features-fluxos.md         # Phase 4 instructions & deliverable template
-│   └── 05-consolidacao.md            # Phase 5 instructions & deliverable template
+│   ├── 01-discovery.md          # Phase 1 instructions & deliverable template
+│   ├── 02-architecture.md             # Phase 2 instructions & deliverable template
+│   ├── 03-domain-and-rules.md          # Phase 3 instructions & deliverable template
+│   ├── 04-features-and-flows.md         # Phase 4 instructions & deliverable template
+│   └── 05-consolidation.md            # Phase 5 instructions & deliverable template
 ├── references/
 │   └── arquiteturas-resumo.md        # Reference guide for architectural styles & distortions
 └── templates/
     ├── tracker-mestre.md             # Master phase-level checklist template
     └── trackers/
-        ├── 01-reconhecimento.md      # Phase 1 granular checklist
-        ├── 02-arquitetura.md         # Phase 2 granular checklist
-        ├── 03-dominio-regras.md      # Phase 3 granular checklist (per-module)
-        ├── 04-features-fluxos.md     # Phase 4 granular checklist (per-module)
-        └── 05-consolidacao.md        # Phase 5 granular checklist
+        ├── 01-discovery.md      # Phase 1 granular checklist
+        ├── 02-architecture.md         # Phase 2 granular checklist
+        ├── 03-domain-and-rules.md      # Phase 3 granular checklist (per-module)
+        ├── 04-features-and-flows.md     # Phase 4 granular checklist (per-module)
+        └── 05-consolidation.md        # Phase 5 granular checklist
 
 ```
 
